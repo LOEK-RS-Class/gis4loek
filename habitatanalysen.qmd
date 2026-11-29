@@ -2,15 +2,24 @@
 title: Habitatanalysen
 ---
 
-!TBD!
+
 
 ## Vorlesung
 
+<embed src="slides/08_Multikriterienanalyse.pdf" type="application/pdf" width="100%" height="500">
 
-Habitatanalysen als ein praktischer Anwendungsfall von Mulikriterienanalyse.
 
 ### Multikriterienanalyse
 Die Multikriterienanalyse (MCA) ist ein methodischer Ansatz, um komplexe Entscheidungen zu unterstützen, bei denen mehrere unterschiedliche Faktoren gleichzeitig berücksichtigt werden müssen. In GIS wird sie häufig als gewichtete Overlay-Analyse umgesetzt, bei der verschiedene Rasterebenen miteinander kombiniert werden. Das Ziel ist es, aus einer Vielzahl von Einzelkriterien eine zusammenfassende Bewertung – z. B. eine Eignungskarte – zu erstellen.
+In der Landschaftsökologie ergeben sich vielfältige Anwendungsmöglichkeiten für die Multikriterienanalyse (MCA). Typische Beispiele sind:
+
+- Habitat- und Eignungsmodelle: Identifikation geeigneter Lebensräume für bestimmte Tier- und Pflanzenarten oder potenzieller Wildtierkorridore durch die Kombination von Kriterien wie Landbedeckung, Nahrungsverfügbarkeit, Habitatstruktur und Störungsquellen.
+
+- Landschafts- und Naturschutzplanung: Priorisierung von Flächen für Schutz- und Renaturierungsmaßnahmen anhand von Kriterien wie Biodiversität, Vorkommen gefährdeter Arten, Biotopverbund und Seltenheit von Lebensräumen.
+
+- Risiko- und Vulnerabilitätsanalyse: Identifikation besonders gefährdeter Flächen, beispielsweise hinsichtlich Bodenerosion oder Überschwemmungen, durch die Kombination von Hangneigung, Bodenart, Niederschlag und Landbedeckung.
+
+- Standortplanung für Infrastruktur und erneuerbare Energien: Identifikation geeigneter Standorte für Windenergieanlagen oder Infrastrukturtrassen unter Berücksichtigung ökologischer, technischer und wirtschaftlicher Kriterien, beispielsweise Windpotenzial, Erschließbarkeit, Siedlungsnähe und Schutzgebiete.
 
 
 ### Habitatanalyse als ein Anwendungsfall der Multikriterienanalyse
@@ -37,6 +46,10 @@ Damit die kontinuierlichen Werte vergleichbar werden, müssen sie alle zunächst
 
 Die Stärke der Multikriterienanalyse liegt darin, dass sie subjektive Einschätzungen (z. B. die Wahl der Gewichte) transparent macht und in einem nachvollziehbaren Prozess zusammenführt. Gleichzeitig können Unsicherheiten berücksichtigt werden, indem z. B. alternative Gewichtungen durchgespielt werden (Sensitivitätsanalyse). Die Multikriterienanalyse ist damit ein wertvolles Werkzeug für die räumliche Planung, den Naturschutz und die Landschaftsbewertung, also überall dort, wo mehrere konkurrierende Faktoren gegeneinander abgewogen werden müssen.
 
+
+![Vorgehensweise Habitatanalyse](images/Habitatanalyse.png){#fig-intersections width="80%"}
+
+
 ### Multikriterienanalyse in der Praxis
 
 Entsprechend des Vorgehens wie oben beschreiben sind folgende Schritte durchzuführen:
@@ -51,12 +64,12 @@ Entsprechend des Vorgehens wie oben beschreiben sind folgende Schritte durchzuf�
 
 2. Definition der Art der Kriterien
 Was sind kontinuierliche Kriterien, was sind Ausschlusskriterien?
-Für die Ausschlusskriterien: Reklassifiziere die Flächen, die für die Art nicht geeignet sind, auf NoData. Alle geeigneten Flächen bekommen den Wert 1. Später multiplizierst du die Eignungskarte mit diesem Ausschluss-Raster: Eignung * Ausschluss. Dadurch werden ungeeignete Flächen automatisch zu NoData und fallen aus der Karte heraus.
+Für die Ausschlusskriterien: Reklassifiziere die Flächen, die für die Art nicht geeignet sind, auf 0 oder NoData. Alle geeigneten Flächen bekommen den Wert 1. Später multiplizierst du die Eignungskarte mit diesem Ausschluss-Raster: Eignung * Ausschluss. Dadurch werden ungeeignete Flächen automatisch zu 0 oder NoData.
 
 3. Bewertung der kontinuierlichen Kriterien und Standardisierung
 Falls erforderlich, nutze Reklassifizierungstool (z.B "nach Tabelle neu klassifizieren") sowie den Rasterrechner um deine Rasterdaten im Hinblick auf die Eignung zu bewerten.
-Wichtig: Alle Kriterien müssen im Anschluss den gleichen Wertebereich erhalten (z.B. 0–100), sonst ist die anschließende Gewichtung nicht sinnvoll. Ein Kriterium mit Werten von 0–100 würde sonst ein Kriterium mit Werten von 0–1 komplett dominieren
-Über das Werkzeug "Raster Skalieren" kannst du die Werte auf einen neuen gemeinsamen Wertebereich skalieren (z.B 0-100) umd die einzelnen Kriterien vergleichbar zu machen.
+Wichtig: Alle Kriterien müssen im Anschluss den gleichen Wertebereich erhalten (z.B. 0–1), sonst ist die anschließende Gewichtung nicht sinnvoll. Ein Kriterium mit Werten von 0–100 würde sonst ein Kriterium mit Werten von 0–1 komplett dominieren.
+Über das Werkzeug "Raster Skalieren" kannst du die Werte auf einen neuen gemeinsamen Wertebereich skalieren (z.B 0-1) umd die einzelnen Kriterien vergleichbar zu machen.
 
 4. Weighted Overlay
 Über des Rasterrechner kannst du jetzt die einzelnen Kriterien gewichten und verrechnen. Zb. Geländehöhe x 0.2 + Distanz_zu_Wasser x 0.8.
@@ -64,8 +77,6 @@ Achte darauf, dass die Gewichte in Dezimalzahlen angegeben werden (0,2 und 0,8).
 
 Tipp: Führe die Berechnung mit unterschiedlichen Gewichtungen durch und vergleiche die Ergebnisse. So siehst du, ob deine Habitatkarte stark von der gewählten Gewichtung abhängt.
 
-
-Hinweis: Es soll abschließend erwähnt werden, dass es Plugins gibt, die die umfangreichen Schritte kombinieren. Die konzeptionellen Überlegungen (Was sind Kriterien, wie bewerte und gewichte ich sie) werden hier allerdings nicht abgenommen und das dahinterliegende Vorgehen ist i.d.R das gleiche.
 
 
 
@@ -75,31 +86,27 @@ Hinweis: Es soll abschließend erwähnt werden, dass es Plugins gibt, die die um
 
 :::{.callout-tip}
 ## Aufgabe:
-Wo befinden sich potenziell geeignete Lebensräume für eine fiktive Tierart? Diese hochspezialisierte Art kommt NUR auf Flächen mit Vegetation vor. je näher an Gewässern desto besser ist das Habitat und je höher die Heterogenität der Vegetationshöhe (d.h. es kommt sowohl hohe als auch niedrige Vegetation vor).
+Wo befinden sich potenziell geeignete Lebensräume für die Wildkatze in Nordwestdeutschland? Für die Übung gehen wir von folgendem Konzept aus: Die Wildkatze kommt nur im Wald vor, sie bevorzugt strukturreiches Gelände für Versteckmöglichkeiten. Sie bevorzugt weiterhin eine Nähe zum Waldrand da es die Nahrungsverfügbarkeit erhöht. Nähe zu Siedlungsgebieten ist dagegen negativ zu bewerten.
 
-Daten (Die Distanz zu Gewässern sowie die Heteorgenität der Vegetation habt ihr schon selbst berechnet. Zur Sicherheit sind die Ergebniss aber aber nochmal verlinkt):  
+Als Datengrundlage habt ihr ein Raster der Waldgebiete, ein Raster welches Distanz zu Waldrändern beinhaltet, eines welches Distanz zu Siedlungsgebieten zeigt und eins welches das topographische Strukturreichtum charakteristiert. Datengrundlage dafür waren Corine Landcover sowie das SRTM Geländemodell. 
 
-- Flächen mit Vegetation (Quelle: https://www.opengeodata.nrw.de/produkte/geobasis/lusat/akt/lb_nrw/): https://uni-muenster.sciebo.de/s/7GcSrsRcCHFxKKA
-
-- Distanz zu Gewässern: https://uni-muenster.sciebo.de/s/EXy72biKfSErK3i
-
-- Heterogenität der Vegetationshöhen (Berechnet als Standardabweichung auf einer 5x5 Umgebung): https://uni-muenster.sciebo.de/s/dxWdwJjqCs4nNw5
-
-Die Daten liegen bereits in einheitlicher Geometrie vor.
 
 Geht folgendermaßen vor:
 
+0. Ladet die [Daten](https://uni-muenster.sciebo.de/s/MAD3EprCM7N3sN2) herunter
+
+
 1. Kriterien definieren: Überlegt, welches der Kriterien ein Ausschlusskriterium (harte Grenze) ist und welche kontinuierliche Eignungskriterien sind. Begründet eure Entscheidung.
 
-2. Vorbereitung der Ausschlusskriterien: schon erledigt :) Das Raster zu den Flächen mit Vegetation hat ebreits andere Flächen als No data klassifiziert.
+2. Stellt sicher, dass für die Ausschlusskriterien ungeeignete Flächen als 0 oder NoData angegeben sind, und grundsätzlich geeignete Flächen als 1. 
 
-3. Bewertung der Kriterien: Überlegt, wie ihr die Kriterien fachlich begründet in Eignung übersetzt: Was bedeutet z. B. „geringe Distanz zu Gewässern“ für die Eignung? Was bedeutet „hohe Heterogenität der Vegetationshöhe“ für die Eignung? Um "geringe Distanz zu Gewässern" in Habitateignung zu übersetzen, muss der Werteberich invertiert werden (multipliziere das Raster mit -1), sodass geringe Werte eine geringe Eignung anzeigen. Das Ergebnis von Schritt 3 ist für jedes Kriterium ein Raster  in dem niedrige Werte geringe Eignung und hohe Werte eine hohe Eignung anzeigen.
+3. Bewertung der Kriterien: Überlegt, wie ihr die Kriterien fachlich begründet in Eignung übersetzt: Was bedeutet z. B. „geringe Distanz zum Waldrand“ für die Eignung? Was bedeutet „hohe Heterogenität der Vegetationshöhe“ für die Eignung? Um "geringe Distanz zu Siedlungen" in Habitateignung zu übersetzen, muss der Werteberich invertiert werden (multipliziere das Raster mit -1), sodass geringe Werte eine geringe Eignung anzeigen. Das Ergebnis von Schritt 3 ist für jedes Kriterium ein Rasterin dem niedrige Werte geringe Eignung und hohe Werte eine hohe Eignung anzeigen.
 
-4. Skalierung: Bewertet die kontinuierlichen Kriterien so, dass sie auf einen gemeinsamen Wertebereich standardisiert werden (z. B. 0–100).
+4. Skalierung: Bewertet die kontinuierlichen Kriterien so, dass sie auf einen gemeinsamen Wertebereich standardisiert werden (z. B. 0–1).
 
 5. Gewichtung: Legt Gewichte für die kontinuierlichen Kriterien fest. Die Summe der Gewichte muss 1 bzw. 100 % ergeben.
 
-6. Overlay / Verrechnung: Verrechnet die gewichteten Kriterien im Rasterrechner. Wendet das Ausschlusskriterium an, sodass ungeeignete Flächen aus dem Ergebnis fallen (Multiplikation).
+6. Overlay / Verrechnung: Verrechnet die gewichteten Kriterien im Rasterrechner. Wendet das Ausschlusskriterium an (Multiplikation), sodass ungeeignete Flächen als 0 oder NoData angegeben werden.
 
 
 
