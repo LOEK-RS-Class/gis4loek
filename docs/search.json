@@ -415,7 +415,7 @@
     "href": "topography.html#übung-topographische-berechnungen-und-visualisierung",
     "title": "Topographische Analysen",
     "section": "Übung: Topographische Berechnungen und Visualisierung",
-    "text": "Übung: Topographische Berechnungen und Visualisierung\n\n\n\n\n\n\nTipAufgabe: SRTM\n\n\n\n\nUnter https://uni-muenster.sciebo.de/s/sGk3yc2ZZypprTb könnt ihr SRTM Daten in 90m Auflösung für das Münsterländer Becken und den Teutoburger Wald herunterladen.\nBerechne die Hangneigung (slope), die Exposition (aspect) und eine Schummerung (Hillshade) aus den Geländedaten.\n\n\n\n\n\n\n\n\n\nTipAufgabe: Visualisierung von Topographischen Daten\n\n\n\n\nVisualisiere eine Topographische Karte aus der Schummerung und den Geländehöhen.\nFinde eine sinnvolle Visualisierung zur Darstellung der Exposition\nBerechne und Visualisiere Isohypsen, also Linien gleicher Höhe (contour).",
+    "text": "Übung: Topographische Berechnungen und Visualisierung\n\n\n\n\n\n\nTipAufgabe: SRTM\n\n\n\n\nUnter https://uni-muenster.sciebo.de/s/A5YKabqdWcB7eDE könnt ihr SRTM Daten in 90m Auflösung für das Münsterländer Becken und den Teutoburger Wald herunterladen.\nBerechne die Hangneigung (slope), die Exposition (aspect) und eine Schummerung (Hillshade) aus den Geländedaten.\n\n\n\n\n\n\n\n\n\nTipAufgabe: Visualisierung von Topographischen Daten\n\n\n\n\nVisualisiere eine Topographische Karte aus der Schummerung und den Geländehöhen.\nFinde eine sinnvolle Visualisierung zur Darstellung der Exposition\nBerechne und Visualisiere Isohypsen, also Linien gleicher Höhe (contour).",
     "crumbs": [
       "Geländeanalysen",
       "Digitale Geländemodelle"

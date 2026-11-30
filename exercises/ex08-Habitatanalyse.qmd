@@ -11,7 +11,7 @@ Zum Bestehen der Aufgabe ist es in Ordnung wenn du dich auf wenige Kriterien kon
 ## Vorbereitung Geländeanalysen
 
 
-- Unter [https://uni-muenster.sciebo.de/s/sGk3yc2ZZypprTb](diesem Link) sind SRTM Daten in 90m Auflösung für das Münsterländer Becken und den Teutoburger Wald. (Was SRTM ist klären wir dann nächste Woche.)
+- Unter [https://uni-muenster.sciebo.de/s/A5YKabqdWcB7eDE](https://uni-muenster.sciebo.de/s/A5YKabqdWcB7eDE) sind SRTM Daten in 90m Auflösung für das Münsterländer Becken und den Teutoburger Wald. (Was SRTM ist klären wir dann nächste Woche.)
 - Ladet die sechs Dateien runter.
 - Nutzt das "merge" / "verschmelzen" Tool im Raster-Menü um die sechs einzelnen Dateien zu einer zusammenzufügen.
 - Projeziert das Ergebniss um in den EPSG:25832.

@@ -36,7 +36,7 @@ Ein Digitales Geländemodell im .tif Format ist technisch gesehen eine georefere
 
 :::{.callout-tip}
 ## Aufgabe: SRTM
-- Unter [https://uni-muenster.sciebo.de/s/sGk3yc2ZZypprTb](diesem Link) könnt ihr SRTM Daten in 90m Auflösung für das Münsterländer Becken und den Teutoburger Wald herunterladen.
+- Unter [https://uni-muenster.sciebo.de/s/A5YKabqdWcB7eDE](https://uni-muenster.sciebo.de/s/A5YKabqdWcB7eDE) könnt ihr SRTM Daten in 90m Auflösung für das Münsterländer Becken und den Teutoburger Wald herunterladen.
 - Berechne die Hangneigung (slope), die Exposition (aspect) und eine Schummerung (Hillshade) aus den Geländedaten.
 :::
 
