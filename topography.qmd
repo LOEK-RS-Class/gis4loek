@@ -20,7 +20,8 @@ Versucht dabei so konkret wie mögliche zu werden.
 
 
 
-Die Datengrundlage für ein Geländemodell sind meist Radarbefliegungen die die Geländehöhe in einem Regelmäßigen Abstand messen und gerastert abspeichern. Für großflächige Analysen bietet es sich an auf Satellitenbasierte aufnahmen zurückzugreifen. Die Shuttle Radar Topographic Mission (SRTM) der NASA bietet beispielsweise Geländedaten in 30 bis 90 m räumlicher Auflösung. Ein Digitales Geländemodell im .tif Format ist technisch gesehen eine georeferenzierte Bilddatei, aber in dieser stehen keine Farbwerte, sondern die Geländehöhe an dieser Position. Jedes Pixel des Raster"bilds" enthält die Geländehöhe über NN an dieser Position. Digitale Geländemodelle können wir uns auch als 3-Dimensionales Netz vorstellen (Mesh, Netzwerk) da der Mittelpunkt jedes Pixels einen X, Y, und Z-Wert definiert.
+Die Datengrundlage für ein Geländemodell sind meist Radarbefliegungen die die Geländehöhe in einem regelmäßigen Abstand messen und als Rasterdaten verbreitet werden. Für großflächige Analysen bietet es sich an auf Satellitenbasierte aufnahmen zurückzugreifen. Die Shuttle Radar Topographic Mission (SRTM) der NASA bietet beispielsweise Geländedaten in 30 bis 90 m räumlicher Auflösung. 
+Ein Digitales Geländemodell im .tif Format ist technisch gesehen eine georeferenzierte Bilddatei, aber in dieser stehen keine Farbwerte, sondern die Geländehöhe an dieser Position. Jedes Pixel des Raster"bilds" enthält die Geländehöhe über NN an dieser Position. Digitale Geländemodelle können wir uns aber auch als 3-Dimensionales Netz vorstellen (Mesh, Netzwerk) da der Mittelpunkt jedes Pixels einen X, Y, und Z-Wert definiert.
 
 
 
@@ -29,14 +30,13 @@ Die Datengrundlage für ein Geländemodell sind meist Radarbefliegungen die die 
 
 
 
-## Topographische Berechnungen
+## Übung: Topographische Berechnungen und Visualisierung
 
-Unter [https://uni-muenster.sciebo.de/s/sGk3yc2ZZypprTb](diesem Link) könnt ihr SRTM Daten in 90m Auflösung für Norddeutschland und benachbarte Staaten herunterladen.
 
 
 :::{.callout-tip}
 ## Aufgabe: SRTM
-- Lade die SRTM Daten für Deutschland herunter.
+- Unter [https://uni-muenster.sciebo.de/s/sGk3yc2ZZypprTb](diesem Link) könnt ihr SRTM Daten in 90m Auflösung für das Münsterländer Becken und den Teutoburger Wald herunterladen.
 - Berechne die Hangneigung (slope), die Exposition (aspect) und eine Schummerung (Hillshade) aus den Geländedaten.
 :::
 
@@ -52,47 +52,32 @@ Unter [https://uni-muenster.sciebo.de/s/sGk3yc2ZZypprTb](diesem Link) könnt ihr
 
 
 
-## Topographic Wetness Index
 
-
-Auf Basis des Geländemodells lassen sich Hydrologische Ableitungen treffen, beispielsweise die Einzugsgebiete von Gewässern, Abflüsse, oder Ganglinien. Diese können auch als ökologische Indikatoren dienen um z.B. potentiell feuchtere Gebiete zu beschreiben oder zu identifizieren.
-Ein weit verbreiteter Indikator ist der Topografic Wetness Index:
-
-![Kopecy et al. 2020](https://ars.els-cdn.com/content/image/1-s2.0-S0048969720373162-ga1_lrg.jpg)
-
-
-
-
-:::{.callout-tip}
-## Aufgabe: Reading Time
-- Lese das Paper von [https://www.sciencedirect.com/science/article/abs/pii/S0048969720373162](Kopecy et al. 2020) zum Topographic Wetness Index. 
-- Beschreibe den TWI in eigenen Worten.
-- Was sind Herausforderungen bei der Nutzung des TWIs für ökologische Fragen?
-
-:::
-
-
-
-
-
-
-:::{.callout-tip}
-## Aufgabe: Ökosystemanalyse
-- Identifiziere potentielle Feuchtgebiete in Nordrhein-Westfalen.
-- Nutze dazu den Topografic Wetness Index.
-- Vergleiche den TWI in verschiedenen Natura 2000 Lebensraumtypen.
-
-:::
-
-
-
-
-## SAGA und GRASS GIS
+## Exkurs: SAGA und GRASS GIS
 
 Neben QGIS gibt es im OSGeo Kosmos weitere GIS Programme die andere Schwerpunkte und Zielgruppen bedienen.
 SAGA ist das System for Automated Geoscientific Analysis [saga-gis.org](https://saga-gis.sourceforge.io/en/index.html) und implementiert u.a. Fernerkundungsalgorithmen, komplexe Simulationen (z.B. Erosion) und Hydrologische Analysewerkzeuge. 
 GRASS GIS ist das Geographic Resources Analysis Support System [grass.osgeo.org](https://grass.osgeo.org/) und legt den Fokus auf Verarbeitungsketten. Auch in GRASS sind spezialisierte Werkzeuge zu vielen Teilbereichen der Landschaftsökologie implementiert. Die [Dokumentation von GRASS ist hervoragend](https://grass.osgeo.org/grass85/manuals/d.rast.html) und gibt einen guten Überblick der Möglichkeiten.
 
 QGIS kann über die Werkzeugkiste auf die SAGA und GRASS Algortihmen zugreifen und diese Ausführen. 
+
+
+
+
+## Weiterführende Links
+
+https://www.aazuspan.dev/blog/terrain-algorithms-from-scratch/
+
+
+
+
+
+
+
+
+
+
+
+
 
 
