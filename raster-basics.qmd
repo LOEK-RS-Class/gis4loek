@@ -35,7 +35,7 @@ Bei der Rasterdatenverarbeitung werden die numerischen Werte einzelner Pixel (Ze
 
 ## Übung
 
-Für die Übungen, ladet das digitale Geländemodell (https://uni-muenster.sciebo.de/s/pWKY2YAMKBgjxZD) und das digitale Oberflächenmodell (https://uni-muenster.sciebo.de/s/mrmkojzc9NSDSm6) von Münster. 
+Für die Übungen, ladet das digitale Geländemodell (https://uni-muenster.sciebo.de/s/pWKY2YAMKBgjxZD) und das digitale Oberflächenmodell (https://uni-muenster.sciebo.de/s/mrmkojzc9NSDSm6) von Münster (Quelle: https://www.opengeodata.nrw.de/produkte/geobasis/hm/). 
 
 :::{.callout-tip}
 ## Aufgabe:
