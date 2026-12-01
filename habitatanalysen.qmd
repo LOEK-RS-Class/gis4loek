@@ -100,7 +100,7 @@ Geht folgendermaßen vor:
 
 2. Stellt sicher, dass für die Ausschlusskriterien ungeeignete Flächen als 0 oder NoData angegeben sind, und grundsätzlich geeignete Flächen als 1. 
 
-3. Bewertung der Kriterien: Überlegt, wie ihr die Kriterien fachlich begründet in Eignung übersetzt: Was bedeutet z. B. „geringe Distanz zum Waldrand“ für die Eignung? Was bedeutet „hohe Heterogenität der Vegetationshöhe“ für die Eignung? Um "geringe Distanz zu Siedlungen" in Habitateignung zu übersetzen, muss der Werteberich invertiert werden (multipliziere das Raster mit -1), sodass geringe Werte eine geringe Eignung anzeigen. Das Ergebnis von Schritt 3 ist für jedes Kriterium ein Rasterin dem niedrige Werte geringe Eignung und hohe Werte eine hohe Eignung anzeigen.
+3. Bewertung der Kriterien: Überlegt, wie ihr die Kriterien fachlich begründet in Eignung übersetzt: Was bedeutet z. B. „geringe Distanz zum Waldrand“ für die Eignung? Was bedeutet „hohe Heterogenität der Vegetationshöhe“ für die Eignung? Um "Distanz zum Waldrand" in Habitateignung zu übersetzen, muss der Werteberich invertiert werden (multipliziere das Raster mit -1), sodass geringe Distanzen zum Waldrand eine hohe Eignung anzeigen. Das Ergebnis von Schritt 3 ist für jedes Kriterium ein Raster in dem niedrige Werte geringe Eignung und hohe Werte eine hohe Eignung anzeigen.
 
 4. Skalierung: Bewertet die kontinuierlichen Kriterien so, dass sie auf einen gemeinsamen Wertebereich standardisiert werden (z. B. 0–1).
 
