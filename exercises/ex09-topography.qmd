@@ -1,0 +1,35 @@
+---
+title: Ex09 - Topographie
+format: pdf
+---
+
+## Berechnungen im Geländemodel
+
+Folgendes Raster ist ein Auszug aus einem Digitalen Geländemodel mit 50 m räumlicher Auflösung.
+
+
+![](../assets/TerrainModelExample.png)
+
+
+
+- Skizzieren Sie die Geländehöhe entlang eines Transekts der gelb markierten Pixel.
+- Um was für eine Landschaftsform / Geländeform könnte es sich bei dem Geländemodel handeln?
+- Berechnen Sie die Hangneigung für das blaue Pixel in horizontaler Richtung. Die unmittelbaren Nachbarn (nicht-Diagonale) sollen dabei doppelt Gewichtet werden.
+
+
+
+
+
+
+
+- Der Terrain Positioning Index (TPI) ist definiert als die Differenz zwischen Pixelwert und dem Mittelwert der umliegenden Zellen. Berechnen Sie den TPI für das blaue Pixel. Hier ist das zugehörige Werkzeug in der QGIS Doku: [https://docs.qgis.org/4.4/en/docs/user_manual/processing_algs/gdal/rasteranalysis.html#gdaltpitopographicpositionindex](https://docs.qgis.org/4.4/en/docs/user_manual/processing_algs/gdal/rasteranalysis.html#gdaltpitopographicpositionindex)
+- Wie lassen sich die Werte des TPI interpretieren? Was bedeuten Werte um 0? Was bedeuten Positive, was negative Werte?
+
+
+
+
+## Topographic Wetness Index
+
+- Lese das Paper von [https://www.sciencedirect.com/science/article/abs/pii/S0048969720373162](Kopecy et al. 2020) zum Topographic Wetness Index. 
+- Beschreibe den TWI in eigenen Worten.
+- Was sind Herausforderungen bei der Nutzung des TWIs für ökologische Fragen?

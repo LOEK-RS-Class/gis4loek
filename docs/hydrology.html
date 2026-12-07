@@ -313,15 +313,27 @@ background-size: cover;
 <section id="vorlesung" class="level2">
 <h2 class="anchored" data-anchor-id="vorlesung">Vorlesung</h2>
 <embed src="slides/05_hydrologie.pdf" type="application/pdf" width="100%" height="500">
-</section>
-<section id="topographic-wetness-index" class="level2">
-<h2 class="anchored" data-anchor-id="topographic-wetness-index">Topographic Wetness Index</h2>
-<p>Auf Basis des Geländemodells lassen sich Hydrologische Ableitungen treffen, beispielsweise die Einzugsgebiete von Gewässern, Abflüsse, oder Ganglinien. Diese können auch als ökologische Indikatoren dienen um z.B. potentiell feuchtere Gebiete zu beschreiben oder zu identifizieren. Ein weit verbreiteter Indikator ist der Topografic Wetness Index:</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://ars.els-cdn.com/content/image/1-s2.0-S0048969720373162-ga1_lrg.jpg" class="img-fluid figure-img"></p>
-<figcaption>Kopecy et al.&nbsp;2020</figcaption>
-</figure>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Aufgabe: Channel Network
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>Nutze das Modul <code>Fill sinks (Wang &amp; Liu)</code> mit dem SRTM Geländemodell vom Münsterland.
+<ul>
+<li>Erzeuge alle Drei Outputs.</li>
+<li>Was bedeuten die Ergebnisse?</li>
+</ul></li>
+<li>Berechne die Flow Accumulation mit dem Modul <code>r.flow</code>.</li>
+<li>Berechne die Stahler Order.</li>
+<li>Berechne das Channel Network mit dem Modul <code>Channel network and drainage basins from multiple inputs</code>.</li>
+</ul>
+</div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -329,15 +341,17 @@ background-size: cover;
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Aufgabe: Ökosystemanalyse
+<span class="screen-reader-only">Tip</span>Topographic Wetness Index
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<ul>
-<li>Identifiziere potentielle Feuchtgebiete in Nordrhein-Westfalen.</li>
-<li>Nutze dazu den Topografic Wetness Index.</li>
-<li>Vergleiche den TWI in verschiedenen Natura 2000 Lebensraumtypen.</li>
-</ul>
+<p>Auf Basis des Geländemodells lassen sich Hydrologische Ableitungen treffen, beispielsweise die Einzugsgebiete von Gewässern, Abflüsse, oder Ganglinien. Diese können auch als ökologische Indikatoren dienen um z.B. potentiell feuchtere Gebiete zu beschreiben oder zu identifizieren. Ein weit verbreiteter Indikator ist der Topografic Wetness Index:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://ars.els-cdn.com/content/image/1-s2.0-S0048969720373162-ga1_lrg.jpg" class="img-fluid figure-img"></p>
+<figcaption>Kopecy et al.&nbsp;2020</figcaption>
+</figure>
+</div>
 </div>
 </div>
 

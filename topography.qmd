@@ -24,8 +24,10 @@ Die Datengrundlage für ein Geländemodell sind meist Radarbefliegungen die die 
 Ein Digitales Geländemodell im .tif Format ist technisch gesehen eine georeferenzierte Bilddatei, aber in dieser stehen keine Farbwerte, sondern die Geländehöhe an dieser Position. Jedes Pixel des Raster"bilds" enthält die Geländehöhe über NN an dieser Position. Digitale Geländemodelle können wir uns aber auch als 3-Dimensionales Netz vorstellen (Mesh, Netzwerk) da der Mittelpunkt jedes Pixels einen X, Y, und Z-Wert definiert.
 
 
+## Vorlesung
 
-<embed src="slides/04_topographie.pdf" type="application/pdf" width="100%" height="500">
+
+<embed src="slides/04-topographie.pdf" type="application/pdf" width="100%" height="500">
 
 
 
