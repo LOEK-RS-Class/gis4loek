@@ -30,6 +30,6 @@ Folgendes Raster ist ein Auszug aus einem Digitalen Geländemodel mit 50 m räum
 
 ## Topographic Wetness Index
 
-- Lese das Paper von [https://www.sciencedirect.com/science/article/abs/pii/S0048969720373162](Kopecy et al. 2020) zum Topographic Wetness Index. 
+- Lese das Paper von [Kopecy et al. 2020](https://www.sciencedirect.com/science/article/abs/pii/S0048969720373162) zum Topographic Wetness Index. 
 - Beschreibe den TWI in eigenen Worten.
 - Was sind Herausforderungen bei der Nutzung des TWIs für ökologische Fragen?
