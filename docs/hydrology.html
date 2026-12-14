@@ -221,6 +221,12 @@ background-size: cover;
  <span class="menu-text">Digitale Geländemodelle</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./hydrology.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Hydrologische Analysen</span></a>
+  </div>
+</li>
       </ul>
   </li>
         <li class="sidebar-item">
@@ -324,6 +330,7 @@ background-size: cover;
 </div>
 <div class="callout-body-container callout-body">
 <ul>
+<li>Aggregiere das Geländemodell auf 500m Pixelgröße mit <code>Raster - Porjection - warp</code></li>
 <li>Nutze das Modul <code>Fill sinks (Wang &amp; Liu)</code> mit dem SRTM Geländemodell vom Münsterland.
 <ul>
 <li>Erzeuge alle Drei Outputs.</li>
@@ -352,6 +359,23 @@ background-size: cover;
 <figcaption>Kopecy et al.&nbsp;2020</figcaption>
 </figure>
 </div>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Aufgabe: TWI
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>Berechne den TWI “von Hand” mit dem Raster Calculator.</li>
+<li>Berechne den TWI mit dem Modul <code>r.topidx</code>.</li>
+<li>BONUS: Berechne den TWI mit SAGA GIS.</li>
+</ul>
 </div>
 </div>
 

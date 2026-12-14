@@ -20,6 +20,7 @@ title: "Hydrology im Geländemodell"
 
 :::{.callout-tip}
 ## Aufgabe: Channel Network
+- Aggregiere das Geländemodell auf 500m Pixelgröße mit `Raster - Porjection - warp`
 - Nutze das Modul `Fill sinks (Wang & Liu)` mit dem SRTM Geländemodell vom Münsterland.
     - Erzeuge alle Drei Outputs.
     - Was bedeuten die Ergebnisse?
@@ -42,4 +43,13 @@ Ein weit verbreiteter Indikator ist der Topografic Wetness Index:
 
 :::
 
+
+
+:::{.callout-tip}
+## Aufgabe: TWI
+
+- Berechne den TWI "von Hand" mit dem Raster Calculator.
+- Berechne den TWI mit dem Modul `r.topidx`.
+- BONUS: Berechne den TWI mit SAGA GIS.
+:::
 

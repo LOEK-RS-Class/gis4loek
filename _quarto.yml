@@ -44,8 +44,8 @@ website:
         contents:
           - href: topography.qmd
             text: Digitale Geländemodelle
-         # - href: hydrology.qmd
-         #   text: Hydrologische Analysen
+          - href: hydrology.qmd
+            text: Hydrologische Analysen
       - text: Thematische Karten
         href: visualisierung.qmd
       - text: Kostenanalyse
