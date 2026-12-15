@@ -1,0 +1,21 @@
+---
+title: Ex10 - Hydrologie
+format: pdf
+---
+
+
+
+## Flow Accumulation
+
+Folgendes Raster ist ein Auszug aus einem Digitalen Geländemodel mit 50 m räumlicher Auflösung.
+
+
+![](../assets/exersice_flow.png)
+
+Berechnen Sie die Flow Accumulation nach dem D8 Algorithmus. Jede Zelle entwässert also in genau eine der 8 Nachbarzellen.
+
+
+
+
+
+

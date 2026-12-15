@@ -14,10 +14,6 @@ title: "Hydrology im Geländemodell"
 
 
 
-
-
-
-
 :::{.callout-tip}
 ## Aufgabe: Channel Network
 - Aggregiere das Geländemodell auf 500m Pixelgröße mit `Raster - Porjection - warp`
