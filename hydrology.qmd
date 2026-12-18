@@ -6,7 +6,7 @@ title: "Hydrology im Geländemodell"
 ## Vorlesung
 
 
-<embed src="slides/05_hydrologie.pdf" type="application/pdf" width="100%" height="500">
+<embed src="slides/05-hydrologie.pdf" type="application/pdf" width="100%" height="500">
 
 
 
@@ -16,7 +16,7 @@ title: "Hydrology im Geländemodell"
 
 :::{.callout-tip}
 ## Aufgabe: Channel Network
-- Aggregiere das Geländemodell auf 500m Pixelgröße mit `Raster - Porjection - warp`
+- Aggregiere das Geländemodell auf 500m Pixelgröße mit `Raster - Projection - warp`
 - Nutze das Modul `Fill sinks (Wang & Liu)` mit dem SRTM Geländemodell vom Münsterland.
     - Erzeuge alle Drei Outputs.
     - Was bedeuten die Ergebnisse?
